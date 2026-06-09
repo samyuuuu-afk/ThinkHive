@@ -1,0 +1,7 @@
+rules:
+  - name: machine_serial
+    pattern: "serial[:\s]+[A-Z0-9\-]{8,}"
+    replacement: "[SERIAL_REDACTED]"
+  - name: batch_id
+    pattern: "batch[:\s#]+[A-Z0-9\-]+"
+    replacement: "[BATCH_REDACTED]"

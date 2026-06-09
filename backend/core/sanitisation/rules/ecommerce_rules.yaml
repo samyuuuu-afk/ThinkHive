@@ -1,0 +1,7 @@
+rules:
+  - name: card_number
+    pattern: "\b(?:\d[ -]?){13,16}\b"
+    replacement: "[CARD_REDACTED]"
+  - name: order_id
+    pattern: "order[:\s#]+[A-Z0-9\-]+"
+    replacement: "[ORDER_REDACTED]"
